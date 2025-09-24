@@ -1,6 +1,6 @@
 Versions
-* Silicon Labs Matter Extension: v2.6.0-1.4
-* Matter / Chip-Tool: ba6168ccd9 
+* Silicon Labs Matter Extension: v2.7.0-1.4
+* Matter / Chip-Tool: 39f0764 
 * OpenThread
   * ot-efr32: 0b2bcd9
   * openthread: fb0446f53
