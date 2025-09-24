@@ -1,4 +1,4 @@
-{ "release":"v2.6.0-1.4-ext",
+{ "release":"v2.7.0-1.4-ext",
   "commits": {
 		"chipTool": "39f0764",
 		"otefr32": "0b2bcd9",
